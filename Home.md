@@ -6,6 +6,8 @@ For our user study, we used a survey to get feedback from users about their expe
 Link to survey used: https://forms.gle/jTvs4J1nS4ajXMTGA
 The survey covers most of the aspects of virtual reality immersion such as flow, presence and cybersickness. The questions on their presence were taken from the igroup presence questionnaire(IPQ).
 
+User results folder: https://github.com/Jj0606/CSD3120_Team16/tree/main/User%20Evaluations
+
 We concluded that most users did not feel very present in the environment. Most considered our application a series of images and they felt it was not realistic compared to the real world. Most were also still aware of their real world location and their surroundings. This means that we can improve the quality of our assets and environment to make it more realistic for our users.
 
 We also concluded that our flow was better implemented. Most users knew what to do at each step and felt that their movement and actions within the application was mostly natural and did not feel hindered by the virtual controls. However, we also found out that most were still aware of the passing of time in the real world and did not feel very absorbed in the experience. In the future, we can probably implement a version without a timer so users can focus fully on the experience and not focus on time.   
